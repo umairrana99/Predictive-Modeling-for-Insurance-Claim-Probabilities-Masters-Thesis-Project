@@ -1,0 +1,7 @@
+# Notebook exports (keep repo language = Jupyter, not HTML)
+*.html
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
